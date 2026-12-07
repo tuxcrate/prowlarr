@@ -16,7 +16,7 @@ tracks:
     upstream:
       datasource: github-releases
       depName: Prowlarr/Prowlarr
-      version: "3.0.2.5777"
+      version: "3.2.0.5840"
     prerelease: true
     tags:
       - "${version}-prerelease"
